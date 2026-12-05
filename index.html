@@ -1,0 +1,439 @@
+<!--/*
+AUTHOR: STESHA TETTEY BUADJORM QUARCOO
+PROGRAMME: BSc. Data Science & Analytics
+LEVEL: 200
+Session: Morning
+Index Number: 2526402837
+*/-->
+<!--TODO:
+1. Meta desc change..done
+2. About..done
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niche Cocoa</title>
+    <meta name = "description" content ="Taste of Ghana">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class = "site-header">
+        <!--Nav-->
+        <div class = "container nav">
+            <a href="index.html" class="logo"><span>Niche</span> Cocoa</a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+
+    <!--BODYYYY - Ckay-->
+    <main>
+        <section class="hero">
+<!--            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Festive Harmattan Edition</p>
+                    <h1>Chocolate for the Holidays🎁</h1>
+                    <p class="lead">Enjoy this festive season with special edition flavours, straight from the fresh cocoa trees of Ghana.</p>
+                    <div class="hero-action">
+                        <a href="shop.html" class="btn">Shop the collection</a>
+                        <a href="#featured" class="btn btn-ghost">See </a>
+                    </div>
+                </div>
+            </div> -->
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Discover the world of cocoa</p>
+                    <h1>A world of chocolate, crafted from cocoa.</h1>
+                    <p class="lead">Discover premium cocoa and chocolate creations, crafted with passion and quality at heart.</p>
+                    <div class="hero-actions">
+                        <a href="shop.html" class="btn">Explore our products</a>
+                        <a href="#featured" class="btn btn-ghost">Connoisseur's favourites</a>
+                    </div>
+                </div> 
+                <div class="hero-art" aria-hidden="true">
+                    <div class="blob b1"></div>
+                    <div class="blob b2"></div>
+                    <div class="blob b3"></div>
+                    <img src="images/image_2.jpeg" class="hero-product hero-product-main" alt="">
+                    <img src="images/image_29.jpeg" class="hero-product hero-product-second" alt="">
+                    <img src="images/image_9.jpeg" class="hero-product hero-product-third" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="perks">
+            <div class="container perks-grid">
+                <div><strong>Quality Ingredients</strong><span>Carefully selected cocoa and chocolate products</span></div>
+                <div><strong>Made with passion</strong><span>Bringing the richness of cocoa to every creation</span></div>
+                <div><strong>From Cocoa to Chocolate</strong><span>Celebrating the craft and versatility of cocoa</span></div>
+            </div>
+        </section>
+        
+        <section class="section" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Popular</h2>
+                    <a href="shop.html" class="link">View all →</a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Explore our collections</h2>
+                </div>
+                <div class="category-grid" id="category-grid"></div>
+            </div>
+        </section>
+
+<!--Aboutttttttt-->
+<!--    <section class="section" id="about">
+            <div class="container about">
+                <h2>Our Story</h2>
+                    <p></p>
+            </div>
+        </section>
+    -->
+        <section class="about-section" id="about">
+
+            <!-- A. OUR STORY -->
+            <section class="about-intro section">
+                <div class="container about-intro-grid">
+
+                    <div class="about-copy">
+                        <p class="eyebrow">Our Story</p>
+                        <h2>Bringing the richness of Ghanaian cocoa to the world.</h2>
+
+                        <p>
+                            Niche Cocoa Industry Limited is a Ghanaian-owned
+                            cocoa processing and confectionery company
+                            established in May 2011.
+                        </p>
+
+                        <p>
+                            From the heart of Ghana, Niche transforms
+                            locally sourced cocoa into quality cocoa
+                            ingredients and chocolate creations.
+                            With a commitment to quality, innovation and
+                            Ghanaian cocoa, we bring the taste of Ghana
+                            to the world.
+                        </p>
+
+                        <a href="shop.html" class="btn">
+                            Explore our products
+                        </a>
+                    </div>
+
+                    <div class="about-image">
+                        <img
+                            src="images/cocoa-beans.jpeg"
+                            alt="Cocoa beans representing Ghana's cocoa industry">
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- Company faxx-->
+            <section class="company-facts section section-alt">
+                <div class="container">
+                    <div class="section-head">
+                        <h2>Who we are</h2>
+                    </div>
+
+                    <div class="facts-grid">
+
+                        <div class="fact">
+                            <strong>2011</strong>
+                            <span>Year established</span>
+                        </div>
+
+                        <div class="fact">
+                            <strong>Ghana</strong>
+                            <span>Our roots and cocoa origin</span>
+                        </div>
+
+                        <div class="fact">
+                            <strong>Single Origin</strong>
+                            <span>Ghanaian cocoa beans</span>
+                        </div>
+
+                        <div class="fact">
+                            <strong>90,000 MT</strong>
+                            <span>Processing capacity reported in the 2021 catalogue</span>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- B. COCOA & INGREDIENTS -->
+            <section class="ingredients-section section" id="ingredients">
+                <div class="container">
+
+                    <div class="section-head">
+                        <div>
+                            <p class="eyebrow">For businesses and manufacturers</p>
+                            <h2>Cocoa & Ingredients</h2>
+                            <p class="lead">
+                                Beyond chocolate, we process cocoa into
+                                versatile ingredients for businesses and
+                                industries.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="ingredients-grid">
+
+                        <article class="ingredient-card">
+                            <img
+                                src="images/cocoa-liquor.jpeg"
+                                alt="Natural cocoa liquor">
+
+                            <div class="ingredient-info">
+                                <h3>Natural Cocoa Liquor</h3>
+                                <p>
+                                    Produced from fermented, dried and
+                                    roasted Ghanaian cocoa beans. The
+                                    catalogue describes it as containing
+                                    approximately 48% cocoa solids and
+                                    52% cocoa butter.
+                                </p>
+                                <span class="product-detail">
+                                    Catalogue packaging: 25kg carton
+                                </span>
+                            </div>
+                        </article>
+
+
+                        <article class="ingredient-card">
+                            <img
+                                src="images/cocoa-butter.png"
+                                alt="Cocoa butter">
+
+                            <div class="ingredient-info">
+                                <h3>Cocoa Butter</h3>
+                                <p>
+                                    Edible cocoa fat extracted from cocoa
+                                    liquor through hydraulic pressing.
+                                    Used in confectionery and other
+                                    manufacturing applications.
+                                </p>
+                                <span class="product-detail">
+                                    Catalogue packaging: 25kg carton
+                                </span>
+                            </div>
+                        </article>
+
+
+                        <article class="ingredient-card">
+                            <img
+                                src="images/cocoa-cake.jpeg"
+                                alt="Cocoa cake">
+
+                            <div class="ingredient-info">
+                                <h3>Cocoa Cake</h3>
+                                <p>
+                                    The cocoa solids remaining after
+                                    the extraction of cocoa butter.
+                                    Available in natural and alkalized
+                                    varieties.
+                                </p>
+                                <span class="product-detail">
+                                    Catalogue packaging: 1,000kg bag
+                                </span>
+                            </div>
+                        </article>
+
+
+                        <article class="ingredient-card">
+                            <img
+                                src="images/cocoa-beans.jpeg"
+                                alt="Natural cocoa powder">
+
+                            <div class="ingredient-info">
+                                <h3>Cocoa Powder</h3>
+                                <p>
+                                    Produced by pulverising cocoa solids.
+                                    Available in natural and alkalized
+                                    varieties for different applications.
+                                </p>
+                                <span class="product-detail">
+                                    Catalogue packaging: 25kg bag
+                                </span>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <div class="business-cta">
+                        <div>
+                            <h3>Looking for cocoa ingredients?</h3>
+                            <p>
+                                Get in touch with our team to discuss
+                                your business requirements.
+                            </p>
+                        </div>
+
+                        <a href="mailto:confectionery@nichecocoa.com"
+                        class="btn">
+                            Request a Business Quote
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- C. Certss -->
+            <section class="quality-section section section-alt">
+                <div class="container">
+
+                    <p class="eyebrow">Our commitment</p>
+                    <h2>Quality at every stage.</h2>
+
+                    <p class="lead">
+                        Quality is central to the sourcing, processing
+                        and production of cocoa and confectionery products.
+                    </p>
+
+                    <div class="credentials-grid">
+                        <div>FSSC 22000</div>
+                        <div>Organic</div>
+                        <div>Kosher</div>
+                        <div>Halaal</div>
+                        <div>UTZ</div>
+                        <div>Fairtrade</div>
+                        <div>Ghana Standards Authority</div>
+                        <div>Ghana FDA</div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- D. AWARDS -->
+            <section class="awards-section section">
+                <div class="container">
+
+                    <p class="eyebrow">Recognition</p>
+                    <h2>A journey of achievement.</h2>
+
+                    <p class="lead">
+                        Niche Cocoa's 2021 catalogue highlights
+                        recognition across Ghana's export and
+                        confectionery industries.
+                    </p>
+
+                    <div class="awards-grid">
+
+                        <article class="award">
+                            <span class="award-year">2013–2015</span>
+                            <h3>Ghana Exporter of the Year</h3>
+                            <p>Recognition across three consecutive years.</p>
+                        </article>
+
+                        <article class="award">
+                            <span class="award-year">2017–2018</span>
+                            <h3>President's Exporter Awards</h3>
+                            <p>Exporter recognition in 2017 and 2018.</p>
+                        </article>
+
+                        <article class="award">
+                            <span class="award-year">2018</span>
+                            <h3>Made in Ghana Awards</h3>
+                            <p>Premium Quality Confectionery of the Year.</p>
+                        </article>
+
+                        <article class="award">
+                            <span class="award-year">2019–2020</span>
+                            <h3>Ghana Cocoa & Made in Ghana Awards</h3>
+                            <p>Recognition for cocoa processing, chocolate
+                            and packaging achievements.</p>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- E. CONTACT -->
+            <section class="contact-section section section-alt" id="contact">
+                <div class="container contact-content">
+
+                    <div>
+                        <p class="eyebrow">Get in touch</p>
+                        <h2>Let's talk cocoa.</h2>
+                        <p class="lead">
+                            Whether you're looking for chocolate products
+                            or industrial cocoa ingredients, we'd be
+                            happy to hear from you.
+                        </p>
+                    </div>
+
+                    <div class="contact-details">
+
+                        <div class="contact-item">
+                            <span>Phone</span>
+                            <a href="tel:+233200700014">
+                                +233 (0)20 070 0014
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <span>Email</span>
+                            <a href="mailto:confectionery@nichecocoa.com">
+                                confectionery@nichecocoa.com
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <span>Location</span>
+                            <p>Community 1, Tema, Ghana</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+        </section>
+ 
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Niche Cocoa Ghana. All rights reserved.</p> 
+        </div>
+    </footer>
+    
+    <!--Cart Drawer-->
+    <div class="overlay" data-cart-close></div>
+    <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <div class="cart-total"><span>Total</span><strong id="carttotal">$0.00</strong></div>
+        <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+    </aside>
+    <!--Script Tags-->
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
